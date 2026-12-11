@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "MenuBloxFruits": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "6nd2-093d"
+}
