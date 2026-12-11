@@ -1,0 +1,15 @@
+{
+  "build": "u3u5-694225",
+  "stack": [
+    "bash",
+    "lua",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 369,
+  "rev": "bfk6-0919"
+}
